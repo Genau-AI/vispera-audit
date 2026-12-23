@@ -1,0 +1,3 @@
+# Public Sigsum keys of the test record (not secrets): gitleaks' generic-api-key rule matches 64-hex strings.
+tests/test_rules.py:generic-api-key:29
+doc/guide.md:generic-api-key:293

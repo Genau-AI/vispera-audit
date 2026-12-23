@@ -1,0 +1,6 @@
+vispera-gate-v1
+gate_id=sin.d-1
+gate=2026-12-23T11:22-06:00
+deadline=2026-12-23T11:22-06:00
+test.mx.prices-mda.sin.zona.monterrey.pnd.d-1 2026-12-24 forecast cc07e80d8de6a99df01a606530c8a850398f3076cee4f40950402ae26deeea07
+test.mx.prices-mda.sin.zona.puebla.pnd.d-1 2026-12-24 forecast 7574d404d26f8905551b3f0f9ea8c0fa584a718b0de9d5f316f750cfd8e273fa

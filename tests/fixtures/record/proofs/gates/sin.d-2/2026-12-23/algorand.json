@@ -1,0 +1,10 @@
+{
+ "tx": "WW7O5WIXNYFS4OUM2NFQNAYRL2RC6YGEWBWUPOAAWAMXX5FGHRRA",
+ "round": 68156627,
+ "block_hash": "Z5XGRTYP2BZR2I7J66QZAC7WKPPFNODAZ4K7FBID7WBY2O6XTV5A",
+ "block_time": 1798045703,
+ "genesis": "mainnet-v1.0",
+ "address": "UADG2S6XMDWC3CTREFSHD3BKTWMRSTVFWJZ2YSP5CX4QMGTVKRPOZWDTTY",
+ "fee_microalgo": 4000,
+ "note": "vispera + SHA-256 of the file, lease = SHA-256 of the file; Falcon-1024 signature"
+}
